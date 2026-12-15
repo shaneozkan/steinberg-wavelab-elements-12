@@ -75,3 +75,4 @@ Yes. The DDP export option is available in the montage window under File > Expor
 Steinberg and WaveLab are trademarks of Steinberg Media Technologies GmbH. Windows is a trademark of Microsoft Corporation. Product names and features described here refer to the Windows release of Steinberg Wavelab Elements 12 only.
 
 <!-- m:28a5c1f24e -->
+
